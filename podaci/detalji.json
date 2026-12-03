@@ -91,6 +91,10 @@
   "novogradnja": false,
   "sobe": 3
  },
+ "https://www.demare.hr/nekretnine/stanovi/zadar-borik-5559.html": {
+  "novogradnja": true,
+  "sobe": 3
+ },
  "https://www.demare.hr/nekretnine/stanovi/zadar-crvene-kuce-5156.html": {
   "novogradnja": true,
   "sobe": 3
@@ -431,6 +435,14 @@
   "novogradnja": true,
   "sobe": 3
  },
+ "https://www.demare.hr/nekretnine/stanovi/zadar-visnjik-5557.html": {
+  "novogradnja": true,
+  "sobe": 2
+ },
+ "https://www.demare.hr/nekretnine/stanovi/zadar-visnjik-5558.html": {
+  "novogradnja": true,
+  "sobe": 2
+ },
  "https://www.demare.hr/nekretnine/stanovi/zadar-vostarnica-5312.html": {
   "novogradnja": false,
   "sobe": 3
@@ -518,5 +530,15 @@
   "kvart": "Petrići",
   "novogradnja": false,
   "sobe": 4
+ },
+ "https://www.nina-dom.hr/realestates/agency-7/realestate-2878-apartment-sale-zadar-48-63-m2": {
+  "kvart": "Ploča",
+  "novogradnja": false,
+  "sobe": 1
+ },
+ "https://www.nina-dom.hr/realestates/agency-7/realestate-2879-zadar-ploca-new-3-bedroom-apartment-94-32-m-2-parking-spaces": {
+  "kvart": "Ploča",
+  "novogradnja": false,
+  "sobe": 3
  }
 }
