@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-03T04:42:39Z",
+ "azurirano": "2026-12-04T05:47:06Z",
  "izvori": [
   {
    "agencija": "Artis nekretnine",
@@ -19,7 +19,7 @@
    "agencija": "Mareta nekretnine",
    "web": "https://mareta-nekretnine.hr",
    "ukupno": 16,
-   "novogradnja": 2,
+   "novogradnja": 4,
    "greska": null
   },
   {
@@ -32,7 +32,7 @@
   {
    "agencija": "Demare nekretnine",
    "web": "https://www.demare.hr",
-   "ukupno": 134,
+   "ukupno": 132,
    "novogradnja": 66,
    "greska": null
   },
@@ -74,7 +74,7 @@
    "projekt": true,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-trosoban-stan-u-prizemlju-s-velikim-vrtom-za-osjecaj-kuce",
@@ -91,7 +91,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:penthouse-zadar-bazen-useljivo-namjesteno-odlicna-lokacija",
@@ -108,7 +108,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-luksuzan-penthouse-mirna-lokacija-krovna-terasa-pogled-na-more-moderno-namjesten-i-opremljen",
@@ -125,7 +125,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-plovanija-moderan-dvosoban-stan-s-velikim-vrtom-i-2-parkinga-prodaja",
@@ -142,7 +142,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-plovanija-izvrstan-dvosoban-stan-na-prvom-katu-prodaja",
@@ -159,7 +159,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:prilika-namjesten-i-opremljen-stan-odlicna-lokacija-zadar-plovanija-prodaja",
@@ -176,7 +176,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:dvosoban-stan-zadar-maslina-visoko-prizemlje-s-vrtom",
@@ -193,7 +193,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-plovanija-komforan-trosoban-stan-potpuno-namjesten-useljivo",
@@ -210,7 +210,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-visnjik-trosoban-stan-2-kat-lift-2-garazna-mjesta",
@@ -227,7 +227,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-visnjik-s1zb-2-soban-visoko-prizemlje-parking-vrt",
@@ -244,7 +244,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-visnjik-s3zb-2-soban-visoko-prizemlje-dva-parkinga-ostava",
@@ -261,7 +261,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-visnjik-dvosoban-stan-s4zb-1-kat-lift-dva-parkinga",
@@ -278,7 +278,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-visnjik-dvosoban-stan-drugi-kat-2-gpm-lift",
@@ -295,7 +295,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:komforan-dvosoban-stan-prvi-kat-zadar-bokanjac",
@@ -312,7 +312,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-bokanjac-s1-komforan-dvosoban-stan-u-prizemlju-s-vrtom",
@@ -329,7 +329,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "artis:zadar-bokanjac-s2-dvosoban-stan-u-prizemlju-s-vrtom",
@@ -346,7 +346,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "toplokacija:novogradnja-prodaja-plovanija-zadar",
@@ -363,7 +363,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "toplokacija:novogradnja-u-diklo-zadar-rezidencijalno-okruzenje-stanovi",
@@ -380,7 +380,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "toplokacija:prodaja-cijele-zgrade-u-kompletu-novogradnja-plovanija",
@@ -397,24 +397,41 @@
    "projekt": true,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
-   "id": "mareta:189908-prodaja-stan-1-5-sobni-1sdb-zadarska-zupanija-zadar",
-   "naslov": "NOVOGRADNJA ZADAR – CRVENE KUĆE | 1-SOBNI STAN 41,10 m² + LOĐA | PANORAMSKI POGLED NA ZADAR I MORE | 2 PARKIRNA MJESTA",
-   "url": "https://mareta-nekretnine.hr/nekretnina/189908-prodaja-stan-1-5-sobni-1sdb-zadarska-zupanija-zadar",
+   "id": "mareta:195173-prodaja-stan-2-sobni-zadarska-zupanija-zadar",
+   "naslov": "ZADAR (BOKANJAC) – Dvosobni stan u novogradnji s vrtom i dva parkirna mjesta (73 m²)",
+   "url": "https://mareta-nekretnine.hr/nekretnina/195173-prodaja-stan-2-sobni-zadarska-zupanija-zadar",
    "agencija": "Mareta nekretnine",
    "agencija_web": "https://mareta-nekretnine.hr",
    "grad": "Zadar",
-   "kvart": "Crvene kuće",
-   "cijena": 231900,
-   "povrsina": 61.13,
-   "cijena_m2": 3794,
-   "sobe": 1,
+   "kvart": "Bokanjac",
+   "cijena": 225000,
+   "povrsina": 73,
+   "cijena_m2": 3082,
+   "sobe": 2,
    "projekt": false,
    "novogradnja": true,
-   "prvi_put_vidjen": "2026-11-23T05:59:32Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "prvi_put_vidjen": "2026-12-04T05:47:06Z",
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
+  },
+  {
+   "id": "mareta:195175-prodaja-stan-2-sobni-zadarska-zupanija-zadar",
+   "naslov": "ZADAR (BOKANJAC) – Novogradnja, dvosoban stan S2 u prizemlju s prostranim vrtom i 2 parkinga (75,60 m²)",
+   "url": "https://mareta-nekretnine.hr/nekretnina/195175-prodaja-stan-2-sobni-zadarska-zupanija-zadar",
+   "agencija": "Mareta nekretnine",
+   "agencija_web": "https://mareta-nekretnine.hr",
+   "grad": "Zadar",
+   "kvart": "Bokanjac",
+   "cijena": 235000,
+   "povrsina": 75.6,
+   "cijena_m2": 3108,
+   "sobe": 2,
+   "projekt": false,
+   "novogradnja": true,
+   "prvi_put_vidjen": "2026-12-04T05:47:06Z",
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "mareta:189905-prodaja-stan-1-5-sobni-1sdb-zadarska-zupanija-zadar",
@@ -431,7 +448,24 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-11-23T05:59:32Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
+  },
+  {
+   "id": "mareta:189908-prodaja-stan-1-5-sobni-1sdb-zadarska-zupanija-zadar",
+   "naslov": "NOVOGRADNJA ZADAR – CRVENE KUĆE | 1-SOBNI STAN 41,10 m² + LOĐA | PANORAMSKI POGLED NA ZADAR I MORE | 2 PARKIRNA MJESTA",
+   "url": "https://mareta-nekretnine.hr/nekretnina/189908-prodaja-stan-1-5-sobni-1sdb-zadarska-zupanija-zadar",
+   "agencija": "Mareta nekretnine",
+   "agencija_web": "https://mareta-nekretnine.hr",
+   "grad": "Zadar",
+   "kvart": "Crvene kuće",
+   "cijena": 231900,
+   "povrsina": 61.13,
+   "cijena_m2": 3794,
+   "sobe": 1,
+   "projekt": false,
+   "novogradnja": true,
+   "prvi_put_vidjen": "2026-11-23T05:59:32Z",
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1388-zadar-novi-bokanjac",
@@ -441,14 +475,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Novi Bokanjac",
-   "cijena": 299000,
+   "cijena": null,
    "povrsina": 92.36,
-   "cijena_m2": 3237,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-01T23:34:56Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1384-zadar-diklo",
@@ -458,14 +492,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 645000,
+   "cijena": null,
    "povrsina": 98.28,
-   "cijena_m2": 6563,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1382-zadar-crvene-kuce",
@@ -475,14 +509,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 409000,
+   "cijena": null,
    "povrsina": 113.67,
-   "cijena_m2": 3598,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1380-zadar-crvene-kuce",
@@ -492,14 +526,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 251988,
+   "cijena": null,
    "povrsina": 76.36,
-   "cijena_m2": 3300,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1381-zadar-crvene-kuce",
@@ -509,14 +543,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 442000,
+   "cijena": null,
    "povrsina": 129.06,
-   "cijena_m2": 3425,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1373-zadar-diklo",
@@ -526,14 +560,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 679000,
+   "cijena": null,
    "povrsina": 102.3,
-   "cijena_m2": 6637,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1371-zadar-diklo",
@@ -543,14 +577,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 459000,
+   "cijena": null,
    "povrsina": 81.25,
-   "cijena_m2": 5649,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1368-zadar-diklo",
@@ -560,14 +594,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 589000,
+   "cijena": null,
    "povrsina": 94.9,
-   "cijena_m2": 6207,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1366-zadar-borik",
@@ -577,14 +611,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Borik",
-   "cijena": 525000,
+   "cijena": null,
    "povrsina": 115.96,
-   "cijena_m2": 4527,
+   "cijena_m2": null,
    "sobe": 4,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1369-zadar-diklo",
@@ -594,14 +628,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 569000,
+   "cijena": null,
    "povrsina": 97.91,
-   "cijena_m2": 5811,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1240-zadar-borik",
@@ -611,14 +645,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Borik",
-   "cijena": 386640,
+   "cijena": null,
    "povrsina": 85.92,
-   "cijena_m2": 4500,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1364-zadar-borik",
@@ -628,14 +662,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Borik",
-   "cijena": 740000,
+   "cijena": null,
    "povrsina": 155.37,
-   "cijena_m2": 4763,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1243-zadar-borik",
@@ -645,14 +679,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Borik",
-   "cijena": 511150,
+   "cijena": null,
    "povrsina": 112.59,
-   "cijena_m2": 4540,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1351-zadar-crvene-kuce",
@@ -662,14 +696,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 384060,
+   "cijena": null,
    "povrsina": 103.85,
-   "cijena_m2": 3698,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1352-zadar-crvene-kuce",
@@ -679,14 +713,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 242440,
+   "cijena": null,
    "povrsina": 63.95,
-   "cijena_m2": 3791,
+   "cijena_m2": null,
    "sobe": 1,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1335-zadar-vidikovac",
@@ -696,14 +730,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Vidikovac",
-   "cijena": 283900,
+   "cijena": null,
    "povrsina": 86.03,
-   "cijena_m2": 3300,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1317-zadar-borik",
@@ -713,14 +747,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Borik",
-   "cijena": 435000,
+   "cijena": null,
    "povrsina": 86.59,
-   "cijena_m2": 5024,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1337-zadar-vidikovac",
@@ -730,14 +764,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Vidikovac",
-   "cijena": 267000,
+   "cijena": null,
    "povrsina": 80.91,
-   "cijena_m2": 3300,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1312-zadar-borik",
@@ -747,14 +781,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Borik",
-   "cijena": 469000,
+   "cijena": null,
    "povrsina": 117.38,
-   "cijena_m2": 3996,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1343-zadar-vidikovac",
@@ -764,14 +798,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Vidikovac",
-   "cijena": 294120,
+   "cijena": null,
    "povrsina": 89.13,
-   "cijena_m2": 3300,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1338-zadar-vidikovac",
@@ -781,14 +815,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Vidikovac",
-   "cijena": 267900,
+   "cijena": null,
    "povrsina": 81.19,
-   "cijena_m2": 3300,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1306-zadar-crvene-kuce",
@@ -798,14 +832,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 233320,
+   "cijena": null,
    "povrsina": 61.84,
-   "cijena_m2": 3773,
+   "cijena_m2": null,
    "sobe": 1,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1342-zadar-vidikovac",
@@ -815,14 +849,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Vidikovac",
-   "cijena": 265000,
+   "cijena": null,
    "povrsina": 75.72,
-   "cijena_m2": 3500,
+   "cijena_m2": null,
    "sobe": 1,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1333-zadar-crvene-kuce",
@@ -832,14 +866,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 494800,
+   "cijena": null,
    "povrsina": 130.21,
-   "cijena_m2": 3800,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1307-zadar-crvene-kuce",
@@ -849,14 +883,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 244340,
+   "cijena": null,
    "povrsina": 64.67,
-   "cijena_m2": 3778,
+   "cijena_m2": null,
    "sobe": 1,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1014-zadar-diklo",
@@ -866,14 +900,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 670500,
+   "cijena": null,
    "povrsina": 134.1,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1305-zadar-crvene-kuce",
@@ -883,14 +917,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 290339,
+   "cijena": null,
    "povrsina": 78.87,
-   "cijena_m2": 3681,
+   "cijena_m2": null,
    "sobe": 1,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1332-zadar-crvene-kuce",
@@ -900,14 +934,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Crvene kuće",
-   "cijena": 556850,
+   "cijena": null,
    "povrsina": 146.54,
-   "cijena_m2": 3800,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1016-zadar-diklo",
@@ -917,14 +951,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 540850,
+   "cijena": null,
    "povrsina": 108.17,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1298-zadar-belafuza",
@@ -934,14 +968,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Belafuža",
-   "cijena": 350000,
+   "cijena": null,
    "povrsina": 117.95,
-   "cijena_m2": 2967,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1341-zadar-vidikovac",
@@ -951,14 +985,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Vidikovac",
-   "cijena": 337450,
+   "cijena": null,
    "povrsina": 102.26,
-   "cijena_m2": 3300,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1018-zadar-diklo",
@@ -968,14 +1002,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 578600,
+   "cijena": null,
    "povrsina": 115.72,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1268-zadar-borik",
@@ -985,14 +1019,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Borik",
-   "cijena": 495000,
+   "cijena": null,
    "povrsina": 106.75,
-   "cijena_m2": 4637,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1265-zadar-diklo",
@@ -1002,14 +1036,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 560000,
+   "cijena": null,
    "povrsina": 127.34,
-   "cijena_m2": 4398,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1017-zadar-diklo",
@@ -1019,14 +1053,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 847350,
+   "cijena": null,
    "povrsina": 169.47,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1023-zadar-diklo",
@@ -1036,14 +1070,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 472200,
+   "cijena": null,
    "povrsina": 94.44,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1266-zadar-diklo",
@@ -1053,14 +1087,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 580000,
+   "cijena": null,
    "povrsina": 120.34,
-   "cijena_m2": 4820,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1020-zadar-diklo",
@@ -1070,14 +1104,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 489050,
+   "cijena": null,
    "povrsina": 97.81,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1254-zadar-borik",
@@ -1087,14 +1121,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Borik",
-   "cijena": 420000,
+   "cijena": null,
    "povrsina": 100.63,
-   "cijena_m2": 4174,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1019-zadar-diklo",
@@ -1104,14 +1138,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 525050,
+   "cijena": null,
    "povrsina": 105.01,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1024-zadar-diklo",
@@ -1121,14 +1155,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 737400,
+   "cijena": null,
    "povrsina": 147.48,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1021-zadar-diklo",
@@ -1138,14 +1172,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 769500,
+   "cijena": null,
    "povrsina": 153.9,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1022-zadar-diklo",
@@ -1155,14 +1189,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 519500,
+   "cijena": null,
    "povrsina": 103.9,
-   "cijena_m2": 5000,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1183-zadar-plovanija",
@@ -1172,14 +1206,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Plovanija",
-   "cijena": 450000,
+   "cijena": null,
    "povrsina": 119.94,
-   "cijena_m2": 3752,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1231-zadar-diklo",
@@ -1189,14 +1223,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Diklo",
-   "cijena": 441570,
+   "cijena": null,
    "povrsina": 94.2,
-   "cijena_m2": 4688,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1056-zadar-vidikovac",
@@ -1206,14 +1240,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Vidikovac",
-   "cijena": 356000,
+   "cijena": null,
    "povrsina": 102.54,
-   "cijena_m2": 3472,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1060-zadar-vidikovac",
@@ -1223,14 +1257,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Vidikovac",
-   "cijena": 356624,
+   "cijena": null,
    "povrsina": 108.11,
-   "cijena_m2": 3299,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f1058-zadar-vidikovac",
@@ -1240,14 +1274,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Vidikovac",
-   "cijena": 366700,
+   "cijena": null,
    "povrsina": 104.93,
-   "cijena_m2": 3495,
+   "cijena_m2": null,
    "sobe": 3,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "emporia:stan-f889-zadar-poluotok-stari-dio-grada",
@@ -1257,14 +1291,14 @@
    "agencija_web": "https://www.emporia-nekretnine.com",
    "grad": "Zadar",
    "kvart": "Poluotok",
-   "cijena": 629000,
+   "cijena": null,
    "povrsina": 181.8,
-   "cijena_m2": 3460,
+   "cijena_m2": null,
    "sobe": 2,
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-visnjik-5557",
@@ -1281,7 +1315,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-visnjik-5558",
@@ -1298,7 +1332,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-borik-5559",
@@ -1315,7 +1349,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-crvene-kuce-5156",
@@ -1332,7 +1366,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-crvene-kuce-5160",
@@ -1349,7 +1383,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-crvene-kuce-5162",
@@ -1366,7 +1400,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-novi-bokanjac-5413",
@@ -1383,7 +1417,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-novi-bokanjac-5414",
@@ -1400,7 +1434,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-novi-bokanjac-5409",
@@ -1417,7 +1451,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-novi-bokanjac-5408",
@@ -1434,7 +1468,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-smiljevac-5545",
@@ -1451,7 +1485,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-smiljevac-5549",
@@ -1468,7 +1502,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-smiljevac-5546",
@@ -1485,7 +1519,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-smiljevac-5547",
@@ -1502,7 +1536,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-smiljevac-5548",
@@ -1519,7 +1553,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-bili-brig-5098",
@@ -1536,7 +1570,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-bili-brig-5103",
@@ -1553,7 +1587,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-bili-brig-5104",
@@ -1570,7 +1604,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-bili-brig-5108",
@@ -1587,7 +1621,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-novi-bokanjac-5521",
@@ -1604,7 +1638,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-novi-bokanjac-5522",
@@ -1621,7 +1655,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-petrici-5527",
@@ -1638,7 +1672,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-petrici-5528",
@@ -1655,7 +1689,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-petrici-5529",
@@ -1672,7 +1706,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-crvene-kuce-5249",
@@ -1689,7 +1723,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-crvene-kuce-5247",
@@ -1706,7 +1740,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-5255",
@@ -1723,7 +1757,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-5257",
@@ -1740,7 +1774,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-5258",
@@ -1757,7 +1791,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-5260",
@@ -1774,7 +1808,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-5261",
@@ -1791,7 +1825,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-5262",
@@ -1808,7 +1842,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-borik-4725",
@@ -1825,7 +1859,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklovac-5509",
@@ -1842,7 +1876,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vostarnica-5403",
@@ -1859,7 +1893,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-5419",
@@ -1876,7 +1910,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-5418",
@@ -1893,7 +1927,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-5420",
@@ -1910,7 +1944,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklovac-5508",
@@ -1927,7 +1961,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklovac-5507",
@@ -1944,7 +1978,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklovac-5506",
@@ -1961,7 +1995,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklovac-5505",
@@ -1978,7 +2012,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklovac-5504",
@@ -1995,7 +2029,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-bili-brig-5021",
@@ -2012,7 +2046,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-belafuza-5171",
@@ -2029,7 +2063,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-4315",
@@ -2046,7 +2080,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-4624",
@@ -2063,7 +2097,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-4778",
@@ -2080,7 +2114,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-visnjik-5480",
@@ -2097,7 +2131,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-visnjik-5431",
@@ -2114,7 +2148,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-visnjik-5429",
@@ -2131,7 +2165,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-visnjik-5308",
@@ -2148,7 +2182,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-5053",
@@ -2165,7 +2199,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-5054",
@@ -2182,7 +2216,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-5055",
@@ -2199,7 +2233,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-borik-5435",
@@ -2216,7 +2250,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-borik-5436",
@@ -2233,7 +2267,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-borik-5438",
@@ -2250,7 +2284,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-borik-5439",
@@ -2267,7 +2301,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-borik-5440",
@@ -2284,7 +2318,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-borik-5441",
@@ -2301,7 +2335,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-5472",
@@ -2318,7 +2352,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-5467",
@@ -2335,7 +2369,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-vidikovac-5466",
@@ -2352,7 +2386,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-5304",
@@ -2369,7 +2403,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "demare:zadar-diklo-5305",
@@ -2386,7 +2420,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "ninadom:realestate-2880-zadar-ploca-new-apartment-with-garden-53-93-m-2-parking-spaces",
@@ -2403,7 +2437,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "ninadom:realestate-2824-zadar-crvene-kuce-new-build-apartment-with-garden-and-garage-103-85-m",
@@ -2420,7 +2454,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-12-03T04:42:39Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-jednosoban-stan-na-top-lokaciji-s-liftom-i-garazom",
@@ -2437,7 +2471,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novo-luksuzan-stan-s-panoramskim-pogledom-na-more-borik-zadar-74-m%c2%b2",
@@ -2454,7 +2488,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-trosoban-stan-s-krovnom-terasom-i-pogledom",
@@ -2471,7 +2505,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-dvosoban-stan-s-pogledom-na-1-katu-s3-67m2",
@@ -2488,7 +2522,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-dvosoban-stan-u-novogradnji-s-vrtom-s2-72m2",
@@ -2505,7 +2539,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-dvosoban-stan-u-novogradnji-s-vrtom-s1-65-88",
@@ -2522,7 +2556,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-visnjik-stan-u-novogradnji-prizemlje-48m2-top-lokacija",
@@ -2539,7 +2573,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-maraska-park-namjesten-dvoetazan-trosoban-stan-86m2",
@@ -2556,7 +2590,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-borik-penthouse-s-pogledom-92-m2-krovna-terasa",
@@ -2573,7 +2607,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:borik-zadar-penthouse-s-pogledom-84-m2-krovna-terasa",
@@ -2590,7 +2624,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:top-lokacija-komforan-dvosoban-stan-77-m2-1-kat-borik-zadar",
@@ -2607,7 +2641,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-luksuzan-stan-s-bazenom-u-novogradnji",
@@ -2624,7 +2658,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-borik-luksuzan-stan-povrsine-107m2-novogradnja",
@@ -2641,7 +2675,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-novogradnja-trosoban-penthouse-s-otvorenim-pogledom",
@@ -2658,7 +2692,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-trosoban-penthouse-s-otvorenim-pogledom",
@@ -2675,7 +2709,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-dvosoban-stan-na-1-katu-s-otvorenim-pogledom",
@@ -2692,7 +2726,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-komforan-dvosoban-stan-na-1-katu-novogradnje",
@@ -2709,7 +2743,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-novogradnja-komforan-dvosoban-stan-u-prizemlju-s-vrtom",
@@ -2726,7 +2760,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-komforan-dvosoban-stan-s-vrtom-u-novogradnji",
@@ -2743,7 +2777,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:luksuzan-trosoban-penthouse-na-top-lokaciji-na-boriku-u-zadru",
@@ -2760,7 +2794,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:top-cijena-penthouse-s-krovnom-terasom-i-otvorenim-pogledom",
@@ -2777,7 +2811,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:prilika-komforan-dvosoban-stan-s-vrtom-i-pogledom-novogradnja",
@@ -2794,7 +2828,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-vidikovac-komforan-penthouse-s-pogledom",
@@ -2811,7 +2845,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-vidikovac-luksuzan-penthouse-s-pogledom",
@@ -2828,7 +2862,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-vidikovac-luksuzan-trosoban-stan-na-drugom-katu",
@@ -2845,7 +2879,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-na-top-lokaciji-s-liftom-i-garazom",
@@ -2862,7 +2896,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-na-1-katu-na-boriku",
@@ -2879,7 +2913,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:vidikovac-novogradnja-dvosoban-stan-na-1-katu-s-pogledom",
@@ -2896,7 +2930,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-visnjik-luksuzan-stan-u-urbanoj-novogradnji-s-krovnom-terasom",
@@ -2913,7 +2947,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-novogradnja-trosoban-stan-s-vrtom-prizemlje",
@@ -2930,7 +2964,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-novogradnja-dvosoban-stan-pogled-na-more",
@@ -2947,7 +2981,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-trosoban-stan-s-krovnom-terasom-u-zadru-2",
@@ -2964,7 +2998,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-trosoban-stan-s-krovnom-terasom-u-zadru",
@@ -2981,7 +3015,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-na-top-lokaciji-na-boriku-prizemlje-2",
@@ -2998,7 +3032,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-na-top-lokaciji-na-boriku-zadar",
@@ -3015,7 +3049,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:prizemlje-komforan-dvosoban-stan-na-top-lokaciji-na-boriku-zadar",
@@ -3032,7 +3066,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-komforan-stan-na-1-katu-novogradnje-useljiv",
@@ -3049,7 +3083,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-trosoban-stan-s-otvorenim-pogledom-stanovi",
@@ -3066,7 +3100,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-jednosoban-stan-na-drugom-katu-s-pogledom-skrocini",
@@ -3083,7 +3117,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-dvosoban-stan-na-drugom-katu-s-pogledom-skrocini",
@@ -3100,7 +3134,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-na-drugom-katu-skrocini",
@@ -3117,7 +3151,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-jednosoban-stan-na-prvom-katu-skrocini",
@@ -3134,7 +3168,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-dvosoban-stan-na-prvom-katu-skrocini",
@@ -3151,7 +3185,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-u-prizemlju-skrocini",
@@ -3168,7 +3202,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-na-prvom-katu-skrocini-3",
@@ -3185,7 +3219,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-jednosoban-stan-u-prizemlju-skrocini",
@@ -3202,7 +3236,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-na-prvom-katu-skrocini-2",
@@ -3219,7 +3253,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-diklo-suvremen-dvoetazan-stan-s-krovnom-terasom-i-jacuzijem",
@@ -3236,7 +3270,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-diklo-luksuzan-penthouse-u-maloj-urbanoj-vili-s-krovnim-bazenom",
@@ -3253,7 +3287,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-diklo-luksuzan-stan-u-maloj-urbanoj-vili-s-bazenom-novogradnja",
@@ -3270,7 +3304,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:prilika-moderan-dvosoban-stan-na-mocirama-u-zadru-u-novogradnji",
@@ -3287,7 +3321,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-s-krovnom-terasom-u-zadru",
@@ -3304,7 +3338,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-komforan-dvosoban-stan-u-zadru-s-krovnom-terasom",
@@ -3321,7 +3355,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:urban-dvosoban-stan-u-modernoj-novogradnji-na-plovaniji-u-zadru",
@@ -3338,7 +3372,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:moderan-jednosoban-stan-u-urbanoj-novogradnji-na-mocirama-borik",
@@ -3355,7 +3389,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:vidikovac-dvosoban-stan-u-novogradnji-s-pogledom-na-more-i-otoke-2",
@@ -3372,7 +3406,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:visnjik-top-lokacija-dvosobni-stan-s-vrtom",
@@ -3389,7 +3423,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:visnjik-top-lokacija-dvosobni-stan-s-krovnom-terasom",
@@ -3406,7 +3440,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:prilika-bokanjac-atraktivni-dvoetazni-stanovi-u-novogradnji-1800-e-m2",
@@ -3423,7 +3457,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:komforan-dvosoban-stan-s-krovnom-terasom-i-podnim-grijanjem-na-vidikovcu-u-zadru",
@@ -3440,7 +3474,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:atraktivan-dvosoban-stan-na-vidikovcu-u-zadru",
@@ -3457,7 +3491,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:komforni-dvosobni-stan-u-prizemlju-s-vrtom-na-izvrsnoj-lokaciji-u-zadru",
@@ -3474,7 +3508,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:komforni-stan-u-prizemlju-s-vrtom-na-izvrsnoj-lokaciji-na-vidikovcu-u-zadru",
@@ -3491,7 +3525,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:atraktivni-stanovi-na-2-katu-u-urbanom-kompleksu-na-vidikovcu",
@@ -3508,7 +3542,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:atraktivni-stanovi-na-1-katu-u-urbanom-kompleksu-na-vidikovcu-u-zadru",
@@ -3525,7 +3559,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:atraktivni-stanovi-u-prizemlju-u-urbanom-kompleksu-na-vidikovcu-u-zadru",
@@ -3542,7 +3576,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-skrocini-novogradnja-s-pogledom-na-more-dvosoban",
@@ -3559,7 +3593,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-vidikovac-dvoetazni-luksuzni-stanovi-s-krovnom-terasom",
@@ -3576,7 +3610,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-dizajnerski-ureden-penthouse-s-krovnom-terasom-i-jacuzzijem",
@@ -3593,7 +3627,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:borik-dvosoban-stan-lijepo-ureden-76-m2-1-kat-top-lokacija2",
@@ -3610,7 +3644,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:novogradnja-borik-komforan-stan-u-prizemlju-s-vrtom-namjesten",
@@ -3627,7 +3661,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:luksuzan-jednosoban-stan-s-krovnom-terasom-na-skrocinima-u-zadru",
@@ -3644,7 +3678,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:zadar-plovanija-moderan-dvosoban-stan",
@@ -3661,7 +3695,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:visnjik-top-lokacija-komforan-jednosoban-stan",
@@ -3678,7 +3712,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:komforan-stan-u-modernoj-novogranji-na-vidikovcu",
@@ -3695,7 +3729,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:atrakivni-dvosobni-stan-u-urbanoj-novogradnji-na-petricima",
@@ -3712,7 +3746,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:impresivan-dvosoban-stan-u-zadru-u-mocirama",
@@ -3729,7 +3763,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:kvalitetan-dvosoban-stan-u-urbanom-kompleksu-na-mocirama",
@@ -3746,7 +3780,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:moderan-stan-na-mocirama-u-zadru",
@@ -3763,7 +3797,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:ekskluzivan-stan-modernog-dizajna-u-urbanom-kompleksu-na-mocirama",
@@ -3780,7 +3814,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:atraktivan-stan-modernog-dizajna-u-urbanom-kompleksu-na-mocirama",
@@ -3797,7 +3831,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:luksuzni-komforni-stan-modernog-dizajna-u-urbanom-kompleksu-na-mocirama",
@@ -3814,7 +3848,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   },
   {
    "id": "nelmar:atraktivni-stan-modernog-dizajna-u-urbanom-kompleksu-na-mocirama",
@@ -3831,7 +3865,7 @@
    "projekt": false,
    "novogradnja": true,
    "prvi_put_vidjen": "2026-10-29T20:21:07Z",
-   "zadnji_put_vidjen": "2026-12-03T04:42:39Z"
+   "zadnji_put_vidjen": "2026-12-04T05:47:06Z"
   }
  ]
 }
