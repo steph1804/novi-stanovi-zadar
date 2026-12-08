@@ -235,6 +235,10 @@
   "novogradnja": false,
   "sobe": 2
  },
+ "https://www.demare.hr/nekretnine/stanovi/zadar-jazine-5561.html": {
+  "novogradnja": false,
+  "sobe": 2
+ },
  "https://www.demare.hr/nekretnine/stanovi/zadar-novi-bokanjac-5408.html": {
   "novogradnja": true,
   "sobe": 3
@@ -354,6 +358,18 @@
  "https://www.demare.hr/nekretnine/stanovi/zadar-smiljevac-5549.html": {
   "novogradnja": true,
   "sobe": 1
+ },
+ "https://www.demare.hr/nekretnine/stanovi/zadar-stanovi-5562.html": {
+  "novogradnja": true,
+  "sobe": 2
+ },
+ "https://www.demare.hr/nekretnine/stanovi/zadar-stanovi-5563.html": {
+  "novogradnja": true,
+  "sobe": 1
+ },
+ "https://www.demare.hr/nekretnine/stanovi/zadar-stanovi-5564.html": {
+  "novogradnja": true,
+  "sobe": 2
  },
  "https://www.demare.hr/nekretnine/stanovi/zadar-vidikovac-4778.html": {
   "novogradnja": true,
