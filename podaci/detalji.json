@@ -479,6 +479,10 @@
   "novogradnja": true,
   "sobe": 2
  },
+ "https://www.demare.hr/nekretnine/stanovi/zadar-vostarnica-5570.html": {
+  "novogradnja": false,
+  "sobe": 4
+ },
  "https://www.nina-dom.hr/realestates/agency-7/realestate-2452-zadar-spacious-duplex-apartment-with-garden-terrace-2-parking-spaces": {
   "kvart": "Plovanija",
   "novogradnja": false,
@@ -583,5 +587,15 @@
   "kvart": "Plovanija",
   "novogradnja": false,
   "sobe": 1
+ },
+ "https://www.nina-dom.hr/realestates/agency-7/realestate-2890-seafront-gem-in-zadar-2br-apartment-just-steps-from-the-sea": {
+  "kvart": "Diklovac",
+  "novogradnja": false,
+  "sobe": 2
+ },
+ "https://www.nina-dom.hr/realestates/agency-7/realestate-2891-seafront-gem-in-zadar-2br-apartment-just-steps-from-the-sea": {
+  "kvart": "Diklovac",
+  "novogradnja": false,
+  "sobe": 2
  }
 }
